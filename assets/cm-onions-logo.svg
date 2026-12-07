@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none" role="img" aria-label="CM Onions Logo">
+  <!-- Minimalist geometric shallot emblem -->
+  <g transform="translate(18, 16)">
+    <!-- Outer bulb silhouette -->
+    <path d="M44 8 C44 8 42 22 30 32 C17 43 14 58 20 71 C26 83 36 88 44 88 C52 88 62 83 68 71 C74 58 71 43 58 32 C46 22 44 8 44 8 Z" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Inner layered curves -->
+    <path d="M44 18 C40 32 28 43 29 61 C30 74 37 83 44 87" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M44 18 C48 32 60 43 59 61 C58 74 51 83 44 87" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M44 26 L44 87" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round"/>
+    <!-- Crown shoots -->
+    <path d="M44 8 C42 3 39 1 36 0" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M44 8 C46 3 49 1 52 0" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <!-- Root wisps -->
+    <path d="M40 88 L37 94 M44 88 L44 95 M48 88 L51 94" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand Wordmark -->
+  <text x="112" y="58" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="40" letter-spacing="5">CM</text>
+  <line x1="112" y1="68" x2="328" y2="68" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.7"/>
+  <text x="113" y="88" fill="#f4f0ea" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="500" font-size="14" letter-spacing="7">ONIONS</text>
+  <text x="234" y="88" fill="#d4af37" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="12" letter-spacing="1.5">Since 1990</text>
+</svg>
